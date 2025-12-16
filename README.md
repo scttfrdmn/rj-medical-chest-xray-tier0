@@ -1,6 +1,6 @@
 # Chest X-ray Disease Classification with Deep Learning
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17946282.svg)](https://doi.org/10.5281/zenodo.17946282)
 
 **Duration:** 60-90 minutes
 **Platform:** Google Colab or SageMaker Studio Lab
